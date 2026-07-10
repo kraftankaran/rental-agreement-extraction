@@ -54,6 +54,13 @@ python api/app.py
 curl -F "file=@data/test/24158401-Rental-Agreement.png" http://localhost:8000/extract
 ```
 
+Interactive Web UI (Streamlit):
+For a visual, drag-and-drop experience, you can run the Streamlit interface:
+```bash
+streamlit run streamlit_app.py
+```
+This will open a professional web interface in your browser where you can upload documents and instantly see the extracted metadata and image previews.
+
 Run tests: `python -m unittest discover -s tests -v`
 
 ## Solution approach
