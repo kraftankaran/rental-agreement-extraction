@@ -1,0 +1,39 @@
+{
+  "train": {
+    "agreement_value": {
+      "true": 6,
+      "expected": 10,
+      "recall": 0.6
+    },
+    "agreement_start_date": {
+      "true": 6,
+      "expected": 10,
+      "recall": 0.6
+    },
+    "agreement_end_date": {
+      "true": 3,
+      "expected": 10,
+      "recall": 0.3
+    },
+    "renewal_notice_days": {
+      "true": 5,
+      "expected": 9,
+      "recall": 0.5555555555555556
+    },
+    "party_one": {
+      "true": 6,
+      "expected": 10,
+      "recall": 0.6
+    },
+    "party_two": {
+      "true": 5,
+      "expected": 10,
+      "recall": 0.5
+    },
+    "_overall": {
+      "true": 31,
+      "expected": 59,
+      "recall": 0.5254237288135594
+    }
+  }
+}
